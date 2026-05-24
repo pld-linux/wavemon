@@ -2,7 +2,7 @@ Summary:	Monitoring application for wireless network devices
 Summary(pl.UTF-8):	Narzędzie monitorujące dla urządzeń sieci bezprzewodowych
 Name:		wavemon
 Version:	0.7.6
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Applications/Networking
 Source0:	https://github.com/uoaerg/wavemon/archive/v%{version}/%{name}-%{version}.tar.gz
